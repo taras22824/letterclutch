@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="letterclutch"
+version="1.0.0"
+displayName="Letter Clutch"
+
+[[dependencies.letterclutch]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.0-beta,)"
+side="BOTH"
+
+[[dependencies.letterclutch]]
+modId="minecraft"
+type="required"
+versionRange="[26.4,26.5)"
+side="BOTH"
